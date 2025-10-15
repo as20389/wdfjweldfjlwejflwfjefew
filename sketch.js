@@ -20,6 +20,7 @@ class Snow {
   }
   
   show() {
+    //b
     fill(255);
     noStroke();
     ellipse(this.x, this.y, this.size);
